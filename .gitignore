@@ -1,0 +1,11 @@
+# .gitignore
+.env
+*.env
+*.pem
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+__pycache__/
+*.pyc
+venv/
